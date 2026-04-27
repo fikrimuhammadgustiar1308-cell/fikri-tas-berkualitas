@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Toko Belajar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+.product-list {
+    display: flex;
+    gap: 20px;
+}
+
+.product {
+    border: 1px solid #ccc;
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 8px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.cart-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #2980b9;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+</style>
+<body>
+
+<h1>Toko Belajar</h1>
+
+<div class="product-list">
+
+    <div class="product">
+        <img src="gambar/gambar-tas-nike.jpeg">
+        <h3>Produk A</h3>
+        <p>Rp 50.000</p>
+        <button onclick="addToCart('Produk A', 50000)">Tambah Keranjang</button>
+    </div>
+
+    <div class="product">
+        <img src="gambar/gambar-tas-nike.jpeg">
+        <h3>Produk B</h3>
+        <p>Rp 75.000</p>
+        <button onclick="addToCart('Produk B', 75000)">Tambah Keranjang</button>
+    </div>
+
+</div>
+
+<a class="cart-btn" href="cart.html">Lihat Keranjang</a>
+
+</body>
+</html>
